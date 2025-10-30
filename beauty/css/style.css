@@ -1,0 +1,249 @@
+@charset "utf-8";
+/*----------------------------------------
+General
+----------------------------------------*/
+html {
+  font-size: 100%;
+}
+body {
+  background-color: #fcf8f8;
+  color: #1f1f1f;
+  font-family: 'YuGothic', 'Yu Gothic', sans-serif;
+}
+img {
+  max-width: 100%;
+  vertical-align: bottom;
+}
+a {
+  color: #1f1f1f;
+  text-decoration: none;
+  transition: opacity 0.3s;
+}
+a:hover {
+  opacity: 0.7;
+}
+/*----------------------------------------
+Header
+----------------------------------------*/
+#header .logo {
+  width: 100%;
+  max-width: 120px;
+  line-height: 0;
+  position: fixed;
+  top: 30px;
+  left: 30px;
+  z-index: 50;
+}
+#header .logo a {
+  display: block;
+}
+/*----------------------------------------
+Main
+----------------------------------------*/
+.wrapper {
+  max-width: 1040px;
+  padding: 0 20px;
+  margin: 0 auto;
+}
+
+/*----------------------
+Main Visual
+----------------------*/
+.mainvisual img {
+  width: 100%;
+  height: 600px;
+  object-fit: cover;
+}
+/*----------------------
+Concept
+----------------------*/
+.concept {
+  padding-top: 130px;
+  padding-bottom: 130px;
+  position: relative;
+}
+.concept img {
+  max-width: 720px;
+}
+.concept .text {
+  max-width: 600px;
+  background-color: rgba(253, 248, 248, 0.8);
+  padding: 40px;
+  position: absolute;
+  top: 325px;
+  right: 0;
+}
+.concept .text .section-title {
+  font-family: 'YuMincho', serif;
+  font-size: 30px;
+  font-weight: normal;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+.concept .text .description {
+  font-size: 15px;
+  line-height: 1.8;
+  text-align: justify;
+}
+.new-products {
+  background-color: #f4eaea;
+  padding: 130px 0;
+}
+
+.new-products .section-title {
+  font-family: 'YuMincho' , serif;
+  font-size: 80px;
+  font-weight: normal;
+  letter-spacing: 0.1em;
+  line-height:  1.2;
+  margin-bottom: 90px;
+}
+
+.new-products .img-proup {
+  height: 890px;
+  position: relative;
+}
+
+
+.new-products .img-proup div[class^="img"] {
+  /* width: 32%; */
+  position: absolute;
+
+}
+
+.new-products .img-proup .img1 {
+  max-width: 350px;
+  top: 0;
+  left: 42%;
+  z-index: 30;
+}
+.new-products .img-proup .img2 {
+  max-width: 400px;
+  top: 250px;
+  left: 8%;
+  z-index: 20;
+}.new-products .img-proup .img3 {
+  max-width: 480px;
+  top: 570px;
+  left: 40%;
+  z-index: 10;
+}
+
+.new-products .img-proup .img1 .circle {
+  width: 90px;
+  height: 90px;
+  background-color: #333;
+  border-radius: 50%;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  line-height: 1.2;
+  text-align: center;
+  position: absolute;
+  top: -45px;
+  right: -13%;
+  z-index: 40;
+
+}
+.new-type {
+  display: flex;
+  align-items: center;
+}
+
+.new-type .text {
+  width: 50%;
+
+}
+.new-type .text .text-inner {
+  max-width: 520px;
+  padding: 0 60px 0 20px;
+  margin-left: auto;
+}
+
+.new-type .text .section-title {
+  font-family: 'YuMincho', 'Yu Mincho' serif;
+
+}
+
+.new-type .img {
+  width: 50%;
+}
+
+.new-type .img img {
+  height: 480px;
+  object-fit: cover;
+  object-position: left;
+}
+
+
+.online-store {
+  width: 100%;
+  height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;background-image: url(../img/bg.jpg);
+  background-color: rgba(255,255,255,0.5);
+  background-blend-mode: lighten;
+  background-position: center top;
+  background-size: cover;
+}
+
+.online-store .box {
+  width: 100%;
+  max-width: 500px;
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 50px 0;
+  text-align: center;
+}
+
+.online-store .box .title {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 25px;
+
+}
+
+.online-store .box .btn {
+  background-color: #fff;
+  display: inline-block;
+  font-size: 14px;
+  padding:  10px 30px;
+  position: relative;
+
+}
+
+.online-store .box .btn::after {
+  content: "";
+  width: 40px;
+  height: 1px;
+  background-color: #333;
+  position: absolute;
+  top: 20px;
+  right: -20px;
+}
+
+
+footer {
+  background-color: #666;
+  padding: 30px 0;
+}
+
+footer .inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+footer .copyright {
+  color: #fff;
+  font-size: 12px;
+}
+/*----------------------------------------
+コメント大
+----------------------------------------*/
+
+/*----------------------
+コメント中
+----------------------*/
